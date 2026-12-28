@@ -1,0 +1,10 @@
+{
+  "description": "Analyze job postings to identify potential scams, view fraud probability, and spot suspicious keywords for safer job searching.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
